@@ -26,9 +26,9 @@ The free extension is deliberately generous: unlimited rules and JSON import/exp
 
 ## Install
 
-**Free — Chrome Web Store.** Install MockReplay, pin it, open any page and click the toolbar icon; the side panel opens. Reload the page once — content scripts only run on new documents.
+**Free — Chrome Web Store.** Install MockReplay, pin it, open any page and click the toolbar icon; the side panel opens. Reload the page once — content scripts only run on new documents. (The listing is in Chrome Web Store review; this line gets the direct link when it is approved.)
 
-**Pro — Gumroad.** The one-time licence ($29 Personal / $79 Team) comes with the full source ZIP: extension, tests, docs, demo server and build scripts. Unzip it, then:
+**Pro — [Gumroad](https://hwmich5.gumroad.com/l/mockreplay).** The one-time licence ($29 Personal / $79 Team) comes with the full source ZIP: extension, tests, docs, demo server and build scripts. Unzip it, then:
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. **Load unpacked** and select `mockreplay/extension/`.
